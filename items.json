@@ -1,0 +1,79 @@
+{
+  "domestic": [
+    {
+      "id": 1,
+      "name": "Golden Retriever",
+      "category": "dog",
+      "classification": "mammal"
+    },
+    {
+      "id": 2,
+      "name": "Persian Cat",
+      "category": "cat",
+      "classification": "mammal"
+    },
+    {
+      "id": 3,
+      "name": "Hamster",
+      "category": "rodent",
+      "classification": "mammal"
+    },
+    {
+      "id": 4,
+      "name": "Parakeet",
+      "category": "bird",
+      "classification": "aves"
+    },
+    {
+      "id": 5,
+      "name": "Goldfish",
+      "category": "fish",
+      "classification": "pisces"
+    },
+    {
+      "id": 6,
+      "name": "Rabbit",
+      "category": "mammal",
+      "classification": "mammal"
+    }
+  ],
+  "wild": [
+    {
+      "id": 7,
+      "name": "Lion",
+      "category": "big cat",
+      "classification": "mammal"
+    },
+    {
+      "id": 8,
+      "name": "Eagle",
+      "category": "bird of prey",
+      "classification": "aves"
+    },
+    {
+      "id": 9,
+      "name": "Shark",
+      "category": "marine predator",
+      "classification": "pisces"
+    },
+    {
+      "id": 10,
+      "name": "Wolf",
+      "category": "canine",
+      "classification": "mammal"
+    },
+    {
+      "id": 11,
+      "name": "Bear",
+      "category": "mammal",
+      "classification": "mammal"
+    },
+    {
+      "id": 12,
+      "name": "Cobra",
+      "category": "reptile",
+      "classification": "reptilia"
+    }
+  ]
+}
+
