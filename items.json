@@ -4,37 +4,43 @@
       "id": 1,
       "name": "Golden Retriever",
       "category": "dog",
-      "classification": "mammal"
+      "classification": "mammal",
+      "emoji": "🐕"
     },
     {
       "id": 2,
       "name": "Persian Cat",
       "category": "cat",
-      "classification": "mammal"
+      "classification": "mammal",
+      "emoji": "🐱"
     },
     {
       "id": 3,
       "name": "Hamster",
       "category": "rodent",
-      "classification": "mammal"
+      "classification": "mammal",
+      "emoji": "🐹"
     },
     {
       "id": 4,
       "name": "Parakeet",
       "category": "bird",
-      "classification": "aves"
+      "classification": "aves",
+      "emoji": "🦜"
     },
     {
       "id": 5,
       "name": "Goldfish",
       "category": "fish",
-      "classification": "pisces"
+      "classification": "pisces",
+      "emoji": "🐠"
     },
     {
       "id": 6,
       "name": "Rabbit",
       "category": "mammal",
-      "classification": "mammal"
+      "classification": "mammal",
+      "emoji": "🐰"
     }
   ],
   "wild": [
@@ -42,38 +48,43 @@
       "id": 7,
       "name": "Lion",
       "category": "big cat",
-      "classification": "mammal"
+      "classification": "mammal",
+      "emoji": "🦁"
     },
     {
       "id": 8,
       "name": "Eagle",
       "category": "bird of prey",
-      "classification": "aves"
+      "classification": "aves",
+      "emoji": "🦅"
     },
     {
       "id": 9,
       "name": "Shark",
       "category": "marine predator",
-      "classification": "pisces"
+      "classification": "pisces",
+      "emoji": "🦈"
     },
     {
       "id": 10,
       "name": "Wolf",
       "category": "canine",
-      "classification": "mammal"
+      "classification": "mammal",
+      "emoji": "🐺"
     },
     {
       "id": 11,
       "name": "Bear",
       "category": "mammal",
-      "classification": "mammal"
+      "classification": "mammal",
+      "emoji": "🐻"
     },
     {
       "id": 12,
       "name": "Cobra",
       "category": "reptile",
-      "classification": "reptilia"
+      "classification": "reptilia",
+      "emoji": "🐍"
     }
   ]
 }
-
